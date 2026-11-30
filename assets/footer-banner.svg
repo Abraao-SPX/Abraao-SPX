@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="106" viewBox="0 0 900 106" role="img" aria-labelledby="footer-title footer-desc">
+  <title id="footer-title">Rodapé do Perfil de Abraão Paixão</title>
+  <desc id="footer-desc">Citação e assinatura de Abraão Paixão, Aracaju, Sergipe.</desc>
+  <defs>
+    <clipPath id="footer-clip">
+      <rect x="0.5" y="0.5" width="899" height="105" rx="12"/>
+    </clipPath>
+    <linearGradient id="bottom-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <radialGradient id="footer-glow" cx="50%" cy="100%" r="60%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Monaco, Consolas, monospace; }
+  </style>
+  <g clip-path="url(#footer-clip)">
+    <rect width="900" height="106" fill="#0d1117"/>
+    <rect width="900" height="106" fill="url(#footer-glow)"/>
+    <path d="M0 78 Q 225 56 450 76 T 900 72 L 900 106 L 0 106 Z" fill="#161b22" opacity="0.65"/>
+    <rect x="0" y="103" width="900" height="3" fill="url(#bottom-accent)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="105" rx="12" fill="none" stroke="#30363d"/>
+  <text x="450" y="44" text-anchor="middle" class="sans" font-size="14" font-style="italic" fill="#e6edf3">"Boa engenharia mantém o sistema sereno, rápido e seguro quando alguém realmente precisa dele."</text>
+  <text x="450" y="74" text-anchor="middle" class="mono" font-size="11" fill="#8b949e">Abraão Paixão  ·  Aracaju, Sergipe  ·  <tspan fill="#a78bfa">abraao-dev.tech</tspan></text>
+</svg>
