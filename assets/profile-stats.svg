@@ -17,44 +17,44 @@
     <line x1="28" y1="52" x2="872" y2="52" stroke="#21262d"/>
     
         <g transform="translate(55 74)">
-          <text y="27" class="metric">992</text>
+          <text y="27" class="metric">1,0k</text>
           <text y="48" class="label">Contribuições · 12 meses</text>
         </g>
         <g transform="translate(350 74)"><line x1="-35" y1="0" x2="-35" y2="54" stroke="#30363d"/>
-          <text y="27" class="metric">1 dias</text>
+          <text y="27" class="metric">2 dias</text>
           <text y="48" class="label">Sequência atual</text>
         </g>
         <g transform="translate(645 74)"><line x1="-35" y1="0" x2="-35" y2="54" stroke="#30363d"/>
-          <text y="27" class="metric">16</text>
+          <text y="27" class="metric">17</text>
           <text y="48" class="label">Repositórios públicos</text>
         </g>
     <text x="28" y="151" class="section">Linguagens mais usadas</text>
     <rect x="28" y="169" width="844" height="7" fill="#21262d"/>
-    <rect x="28.0" y="169" width="341.6" height="7" fill="#3178c6"/><rect x="370.6" y="169" width="206.5" height="7" fill="#f89820"/><rect x="578.1" y="169" width="190.0" height="7" fill="#f7df1e"/><rect x="769.1" y="169" width="55.1" height="7" fill="#3776ab"/><rect x="825.3" y="169" width="46.7" height="7" fill="#475569"/>
+    <rect x="28.0" y="169" width="339.2" height="7" fill="#3178c6"/><rect x="368.2" y="169" width="199.7" height="7" fill="#f89820"/><rect x="568.9" y="169" width="180.3" height="7" fill="#f7df1e"/><rect x="750.2" y="169" width="66.9" height="7" fill="#3776ab"/><rect x="818.1" y="169" width="53.9" height="7" fill="#475569"/>
     
         <g transform="translate(28.0 202)">
           <circle cx="4" cy="-3" r="3.5" fill="#3178c6"/>
           <text x="14" class="language">TypeScript</text>
-          <text x="14" y="15" class="percentage">40,5%</text>
+          <text x="14" y="15" class="percentage">40,2%</text>
         </g>
         <g transform="translate(196.8 202)">
           <circle cx="4" cy="-3" r="3.5" fill="#f89820"/>
           <text x="14" class="language">Java</text>
-          <text x="14" y="15" class="percentage">24,5%</text>
+          <text x="14" y="15" class="percentage">23,7%</text>
         </g>
         <g transform="translate(365.6 202)">
           <circle cx="4" cy="-3" r="3.5" fill="#f7df1e"/>
           <text x="14" class="language">JavaScript</text>
-          <text x="14" y="15" class="percentage">22,5%</text>
+          <text x="14" y="15" class="percentage">21,4%</text>
         </g>
         <g transform="translate(534.4 202)">
           <circle cx="4" cy="-3" r="3.5" fill="#3776ab"/>
           <text x="14" class="language">Python</text>
-          <text x="14" y="15" class="percentage">6,5%</text>
+          <text x="14" y="15" class="percentage">7,9%</text>
         </g>
         <g transform="translate(703.2 202)">
           <circle cx="4" cy="-3" r="3.5" fill="#475569"/>
           <text x="14" class="language">Outras</text>
-          <text x="14" y="15" class="percentage">6,0%</text>
+          <text x="14" y="15" class="percentage">6,9%</text>
         </g>
   </svg>
