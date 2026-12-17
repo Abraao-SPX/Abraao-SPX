@@ -30,31 +30,31 @@
         </g>
     <text x="28" y="151" class="section">Linguagens mais usadas</text>
     <rect x="28" y="169" width="844" height="7" fill="#21262d"/>
-    <rect x="28.0" y="169" width="339.2" height="7" fill="#3178c6"/><rect x="368.2" y="169" width="199.7" height="7" fill="#f89820"/><rect x="568.9" y="169" width="180.3" height="7" fill="#f7df1e"/><rect x="750.2" y="169" width="66.9" height="7" fill="#3776ab"/><rect x="818.1" y="169" width="53.9" height="7" fill="#475569"/>
+    <rect x="28.0" y="169" width="336.9" height="7" fill="#3178c6"/><rect x="365.9" y="169" width="198.3" height="7" fill="#f89820"/><rect x="565.3" y="169" width="179.1" height="7" fill="#f7df1e"/><rect x="745.3" y="169" width="71.0" height="7" fill="#3776ab"/><rect x="817.3" y="169" width="54.7" height="7" fill="#475569"/>
     
         <g transform="translate(28.0 202)">
           <circle cx="4" cy="-3" r="3.5" fill="#3178c6"/>
           <text x="14" class="language">TypeScript</text>
-          <text x="14" y="15" class="percentage">40,2%</text>
+          <text x="14" y="15" class="percentage">39,9%</text>
         </g>
         <g transform="translate(196.8 202)">
           <circle cx="4" cy="-3" r="3.5" fill="#f89820"/>
           <text x="14" class="language">Java</text>
-          <text x="14" y="15" class="percentage">23,7%</text>
+          <text x="14" y="15" class="percentage">23,5%</text>
         </g>
         <g transform="translate(365.6 202)">
           <circle cx="4" cy="-3" r="3.5" fill="#f7df1e"/>
           <text x="14" class="language">JavaScript</text>
-          <text x="14" y="15" class="percentage">21,4%</text>
+          <text x="14" y="15" class="percentage">21,2%</text>
         </g>
         <g transform="translate(534.4 202)">
           <circle cx="4" cy="-3" r="3.5" fill="#3776ab"/>
           <text x="14" class="language">Python</text>
-          <text x="14" y="15" class="percentage">7,9%</text>
+          <text x="14" y="15" class="percentage">8,4%</text>
         </g>
         <g transform="translate(703.2 202)">
           <circle cx="4" cy="-3" r="3.5" fill="#475569"/>
           <text x="14" class="language">Outras</text>
-          <text x="14" y="15" class="percentage">6,9%</text>
+          <text x="14" y="15" class="percentage">7,0%</text>
         </g>
   </svg>
