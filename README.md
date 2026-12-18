@@ -16,7 +16,7 @@
   <a href="https://printweb.me/">
     <img src="https://img.shields.io/badge/PrintWeb-printweb.me-10b981?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=161b22" alt="PrintWeb em produção: printweb.me"/>
   </a>
-  <a href="https://github.com/Abraao-SPX?tab=repositories">
+  <a href="https://github.com/search?q=user%3AAbraao-SPX&type=repositories&s=updated&o=desc">
     <img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-30363d?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Repositórios no GitHub"/>
   </a>
   <a href="https://www.linkedin.com/in/abraaospx/">
@@ -132,7 +132,7 @@ agora: Evoluindo o PrintWeb, o BeyondTime e fine-tuning de LLMs em PT-BR
     </td>
     <td align="center" width="50%" valign="top">
       <br/>
-      <a href="https://github.com/Abraao-SPX?tab=repositories">
+      <a href="https://github.com/search?q=user%3AAbraao-SPX&type=repositories&s=updated&o=desc">
         <img src="https://img.shields.io/badge/%40Abraao--SPX-Reposit%C3%B3rios%20Open%20Source-06b6d4?style=for-the-badge&logo=github&logoColor=22d3ee&labelColor=0d1117" alt="Repositórios no GitHub"/>
       </a>
       <br/><br/>
@@ -141,7 +141,7 @@ agora: Evoluindo o PrintWeb, o BeyondTime e fine-tuning de LLMs em PT-BR
         <sub>Inclui BeyondTime · PrintWeb · NeuroFlow · Biometria ONNX · Humanizador PT-BR</sub>
       </p>
       <p>
-        <a href="https://github.com/Abraao-SPX?tab=repositories">
+        <a href="https://github.com/search?q=user%3AAbraao-SPX&type=repositories&s=updated&o=desc">
           <img src="https://img.shields.io/badge/Explorar%20Reposit%C3%B3rios-06b6d4?style=flat-square&logo=github&logoColor=white" alt="Explorar todos os repositórios"/>
         </a>
         <a href="https://huggingface.co/Abraao-SPX">
@@ -409,7 +409,7 @@ agora: Evoluindo o PrintWeb, o BeyondTime e fine-tuning de LLMs em PT-BR
   <a href="https://printweb.me/">
     <img src="https://img.shields.io/badge/PrintWeb-printweb.me-10b981?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=161b22" alt="PrintWeb printweb.me"/>
   </a>
-  <a href="https://github.com/Abraao-SPX?tab=repositories">
+  <a href="https://github.com/search?q=user%3AAbraao-SPX&type=repositories&s=updated&o=desc">
     <img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-30363d?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Repositórios GitHub"/>
   </a>
   <a href="https://www.linkedin.com/in/abraaospx/">
