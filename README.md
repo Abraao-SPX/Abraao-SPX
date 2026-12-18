@@ -5,13 +5,16 @@
 
 <!-- TYPING SVG -->
 <a href="https://abraao-dev.tech/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1100&color=A78BFA&center=true&vCenter=true&random=false&width=700&height=42&lines=Engenheiro+de+Software+Full+Stack+%E2%80%A2+Foco+em+Back-End;Java+21+%E2%80%A2+Spring+Boot+%E2%80%A2+Apache+Kafka+%E2%80%A2+Redis;TypeScript+%E2%80%A2+React+%E2%80%A2+Next.js+%E2%80%A2+React+Native+%E2%80%A2+Flutter;IA+Aplicada+%E2%80%A2+Biometria+ONNX+%E2%80%A2+NLP+Antifraude;Autor+Publicado+na+CLIHC+2026+(SBC)" alt="Especialidades de Abraão Paixão" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1100&color=A78BFA&center=true&vCenter=true&random=false&width=700&height=42&lines=Engenheiro+de+Software+Full+Stack+%E2%80%A2+Foco+em+Back-End;Java+21+%E2%80%A2+Spring+Boot+%E2%80%A2+Apache+Kafka+%E2%80%A2+Redis;TypeScript+%E2%80%A2+React+%E2%80%A2+Next.js+%E2%80%A2+React+Native+%E2%80%A2+Flutter;PrintWeb+no+ar+em+printweb.me+%E2%80%A2+IA+com+Gemini;IA+Aplicada+%E2%80%A2+Fine-tuning+de+LLM+%E2%80%A2+Biometria+ONNX;Autor+Publicado+na+CLIHC+2026+(SBC)" alt="Especialidades de Abraão Paixão" />
 </a>
 
 <!-- SOCIAL & QUICK LINKS -->
 <p>
   <a href="https://abraao-dev.tech/">
     <img src="https://img.shields.io/badge/Portf%C3%B3lio-abraao--dev.tech-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=161b22" alt="Portfólio abraao-dev.tech"/>
+  </a>
+  <a href="https://printweb.me/">
+    <img src="https://img.shields.io/badge/PrintWeb-printweb.me-10b981?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=161b22" alt="PrintWeb em produção: printweb.me"/>
   </a>
   <a href="https://github.com/Abraao-SPX?tab=repositories">
     <img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-30363d?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Repositórios no GitHub"/>
@@ -40,9 +43,11 @@
 nome: Abraão Silva Paixão
 idade: 19 anos
 localização: Aracaju, Sergipe — Brasil
-formação: Análise e Desenvolvimento de Sistemas (UNINASSAU · cursando)
+formação: Análise e Desenvolvimento de Sistemas (UNINASSAU · 2025 – dez/2026)
 publicação: Autor publicado na CLIHC 2026 — Sociedade Brasileira de Computação (SBC)
 foco: Engenharia Back-End, Arquitetura Distribuída, Segurança & IA Aplicada
+em_produção: PrintWeb → https://printweb.me (Oracle Cloud · Docker · Cloudflare)
+agora: Evoluindo o PrintWeb, o BeyondTime e fine-tuning de LLMs em PT-BR
 ```
 
 <div align="center">
@@ -83,6 +88,28 @@ foco: Engenharia Back-End, Arquitetura Distribuída, Segurança & IA Aplicada
 <div align="center">
 <table>
   <tr>
+    <td align="center" colspan="2" valign="top">
+      <br/>
+      <a href="https://printweb.me/">
+        <img src="https://img.shields.io/website?url=https%3A%2F%2Fprintweb.me&style=for-the-badge&label=%F0%9F%9F%A2%20printweb.me&up_message=no%20ar&up_color=10b981&down_message=offline&down_color=ef4444&labelColor=0d1117" alt="Status do site printweb.me"/>
+      </a>
+      <br/><br/>
+      <p>
+        <b>🖨️ PrintWeb está em produção!</b> Crie fichas de estudo, resumos, mapas mentais, quizzes e flashcards com <b>Google Gemini AI</b> e exporte em <b>PDF A4</b> com qualidade de impressão — de graça, direto no navegador.<br/>
+        <sub>Spring Boot 3 + React 19 em Docker numa VPS Oracle Cloud (ARM64), atrás do Cloudflare com HTTPS · Páginas de Privacidade e Termos em conformidade com a LGPD</sub>
+      </p>
+      <p>
+        <a href="https://printweb.me/">
+          <img src="https://img.shields.io/badge/Acessar%20printweb.me-10b981?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117" alt="Acessar printweb.me"/>
+        </a>
+        <a href="https://github.com/Abraao-SPX/PrintWeb">
+          <img src="https://img.shields.io/badge/C%C3%B3digo%20Fonte-PrintWeb-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Código fonte do PrintWeb"/>
+        </a>
+      </p>
+      <br/>
+    </td>
+  </tr>
+  <tr>
     <td align="center" width="50%" valign="top">
       <br/>
       <a href="https://abraao-dev.tech/">
@@ -111,14 +138,14 @@ foco: Engenharia Back-End, Arquitetura Distribuída, Segurança & IA Aplicada
       <br/><br/>
       <p>
         Ecossistema público com plataformas full-stack, microsserviços de <b>IA &amp; biometria facial</b>, APIs em <b>Spring Boot</b> e aplicativos mobile em produção.<br/>
-        <sub>Inclui BeyondTime · PrintWeb · NeuroFlow · Biometria ONNX</sub>
+        <sub>Inclui BeyondTime · PrintWeb · NeuroFlow · Biometria ONNX · Humanizador PT-BR</sub>
       </p>
       <p>
         <a href="https://github.com/Abraao-SPX?tab=repositories">
           <img src="https://img.shields.io/badge/Explorar%20Reposit%C3%B3rios-06b6d4?style=flat-square&logo=github&logoColor=white" alt="Explorar todos os repositórios"/>
         </a>
-        <a href="https://abraao-dev.tech/#pesquisa">
-          <img src="https://img.shields.io/badge/Pesquisa%20CLIHC%20%2F%20SBC-161b22?style=flat-square&logo=googlescholar&logoColor=a78bfa" alt="Pesquisa Científica CLIHC 2026 SBC"/>
+        <a href="https://huggingface.co/Abraao-SPX">
+          <img src="https://img.shields.io/badge/Modelos%20no%20Hugging%20Face-161b22?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Modelos de Abraão Paixão no Hugging Face"/>
         </a>
       </p>
       <br/>
@@ -161,11 +188,11 @@ foco: Engenharia Back-End, Arquitetura Distribuída, Segurança & IA Aplicada
     </td>
     <td align="center" width="50%" valign="top">
       <br/>
-      <h3>🖨️ PrintWeb</h3>
-      <sub><b>Full-Stack · IA Generativa, Edição Híbrida &amp; PDF A4</b></sub>
+      <h3>🖨️ PrintWeb <sub><a href="https://printweb.me/">· 🟢 no ar</a></sub></h3>
+      <sub><b>Full-Stack em Produção · IA Generativa, Edição Híbrida &amp; PDF A4</b></sub>
       <br/><br/>
       <p>
-        Plataforma para criação, organização e exportação A4 de <b>fichas de estudo, mapas mentais, quizzes e flashcards SRS</b> impulsionada por <b>Google Gemini AI</b>. Conta com editor híbrido (<b>TipTap 3 + Monaco</b>), colaboração em tempo real via <b>WebSocket + Yjs</b>, Bucket4j e conformidade LGPD.
+        Plataforma para criação, organização e exportação A4 de <b>fichas de estudo, mapas mentais, quizzes e flashcards SRS</b> com <b>Google Gemini AI</b> (fallback em cascata entre modelos e proteção contra <i>prompt injection</i>). Editor híbrido (<b>TipTap 3 + Monaco</b>) com <b>autosave em nuvem</b>, colaboração em tempo real via <b>WebSocket + Yjs</b>, planos Premium com <b>Mercado Pago</b>, JWT + Bucket4j e conformidade <b>LGPD</b>.
       </p>
       <p>
         <img src="https://img.shields.io/badge/Java%2021-161b22?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java 21"/>
@@ -173,10 +200,14 @@ foco: Engenharia Back-End, Arquitetura Distribuída, Segurança & IA Aplicada
         <img src="https://img.shields.io/badge/React%2019-161b22?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19"/>
         <img src="https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=60A5FA" alt="MySQL"/>
         <img src="https://img.shields.io/badge/Gemini%20AI-161b22?style=flat-square&logo=googlegemini&logoColor=A78BFA" alt="Google Gemini AI"/>
+        <img src="https://img.shields.io/badge/Docker%20%2B%20OCI-161b22?style=flat-square&logo=docker&logoColor=38BDF8" alt="Docker na Oracle Cloud"/>
       </p>
       <p>
+        <a href="https://printweb.me/">
+          <img src="https://img.shields.io/badge/Acessar-printweb.me-10b981?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117" alt="Acessar printweb.me"/>
+        </a>
         <a href="https://github.com/Abraao-SPX/PrintWeb">
-          <img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-PrintWeb-10b981?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Repositório PrintWeb"/>
+          <img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-PrintWeb-161b22?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Repositório PrintWeb"/>
         </a>
       </p>
       <br/>
@@ -229,6 +260,34 @@ foco: Engenharia Back-End, Arquitetura Distribuída, Segurança & IA Aplicada
       <br/>
     </td>
   </tr>
+  <tr>
+    <td align="center" colspan="2" valign="top">
+      <br/>
+      <h3>✍️ Humanizador PT-BR <sub>· novo</sub></h3>
+      <sub><b>Machine Learning · Fine-tuning de LLM Open Source</b></sub>
+      <br/><br/>
+      <p>
+        Pipeline open source de <b>curadoria de dados, validação, fine-tuning (SFT + DPO leve) e avaliação</b> de LLMs para reescrita natural de textos em <b>Português Brasileiro</b>, baseado em <b>Qwen3-8B</b> + <b>Unsloth</b> no Google Colab. O modelo final é publicado em <b>GGUF no Hugging Face</b> e roda localmente em um comando com <b>Ollama</b>. CI com Ruff, Pytest e Gitleaks.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=60A5FA" alt="Python"/>
+        <img src="https://img.shields.io/badge/Qwen3--8B-161b22?style=flat-square&logo=alibabacloud&logoColor=A78BFA" alt="Qwen3-8B"/>
+        <img src="https://img.shields.io/badge/Hugging%20Face-161b22?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"/>
+        <img src="https://img.shields.io/badge/Ollama-161b22?style=flat-square&logo=ollama&logoColor=FFFFFF" alt="Ollama"/>
+        <img src="https://img.shields.io/badge/Google%20Colab-161b22?style=flat-square&logo=googlecolab&logoColor=F9AB00" alt="Google Colab"/>
+        <img src="https://img.shields.io/badge/Apache--2.0-161b22?style=flat-square&logo=apache&logoColor=F87171" alt="Licença Apache-2.0"/>
+      </p>
+      <p>
+        <a href="https://github.com/Abraao-SPX/humanizador-ptbr-ml">
+          <img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-Humanizador-a78bfa?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Repositório Humanizador PT-BR"/>
+        </a>
+        <a href="https://huggingface.co/Abraao-SPX/humanizador-ptbr-qwen3-8b-gguf">
+          <img src="https://img.shields.io/badge/Modelo-Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black&labelColor=0d1117" alt="Modelo no Hugging Face"/>
+        </a>
+      </p>
+      <br/>
+    </td>
+  </tr>
 </table>
 </div>
 
@@ -265,6 +324,8 @@ foco: Engenharia Back-End, Arquitetura Distribuída, Segurança & IA Aplicada
       <img src="https://img.shields.io/badge/Apache%20Kafka-161b22?style=for-the-badge&logo=apachekafka&logoColor=FFFFFF" alt="Apache Kafka"/>
       <img src="https://img.shields.io/badge/Google%20Gemini-161b22?style=for-the-badge&logo=googlegemini&logoColor=A78BFA" alt="Google Gemini"/>
       <img src="https://img.shields.io/badge/OpenCV%20%2F%20ONNX-161b22?style=for-the-badge&logo=opencv&logoColor=818CF8" alt="OpenCV e ONNX"/>
+      <img src="https://img.shields.io/badge/Hugging%20Face-161b22?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"/>
+      <img src="https://img.shields.io/badge/Ollama-161b22?style=for-the-badge&logo=ollama&logoColor=FFFFFF" alt="Ollama"/>
     </td>
   </tr>
   <tr>
@@ -344,6 +405,9 @@ foco: Engenharia Back-End, Arquitetura Distribuída, Segurança & IA Aplicada
 <p>
   <a href="https://abraao-dev.tech/">
     <img src="https://img.shields.io/badge/Website-abraao--dev.tech-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=161b22" alt="Website abraao-dev.tech"/>
+  </a>
+  <a href="https://printweb.me/">
+    <img src="https://img.shields.io/badge/PrintWeb-printweb.me-10b981?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=161b22" alt="PrintWeb printweb.me"/>
   </a>
   <a href="https://github.com/Abraao-SPX?tab=repositories">
     <img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-30363d?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Repositórios GitHub"/>
