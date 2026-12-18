@@ -11,7 +11,7 @@
     </style>
     <rect x=".5" y=".5" width="899" height="249" rx="8" fill="#0d1117" stroke="#30363d"/>
     <text x="28" y="34" class="heading">Contribuições no último ano</text>
-    <text x="872" y="34" text-anchor="end" class="summary"><tspan fill="#a78bfa" font-size="15" font-weight="600">1,0k</tspan> contribuições</text>
+    <text x="872" y="34" text-anchor="end" class="summary"><tspan fill="#a78bfa" font-size="15" font-weight="600">1,1k</tspan> contribuições</text>
     <line x1="28" y1="49" x2="872" y2="49" stroke="#21262d"/>
     <rect x="28" y="57" width="844" height="139" rx="6" fill="#161b22" fill-opacity=".42"/>
     <text x="100" y="70" class="month">JAN</text><text x="175" y="70" class="month">FEV</text><text x="235" y="70" class="month">MAR</text><text x="295" y="70" class="month">ABR</text><text x="355" y="70" class="month">MAI</text><text x="430" y="70" class="month">JUN</text><text x="490" y="70" class="month">JUL</text><text x="550" y="70" class="month">AGO</text><text x="625" y="70" class="month">SET</text><text x="685" y="70" class="month">OUT</text><text x="760" y="70" class="month">NOV</text><text x="820" y="70" class="month">DEZ</text>
