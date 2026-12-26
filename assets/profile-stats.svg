@@ -21,7 +21,7 @@
           <text y="48" class="label">Contribuições · 12 meses</text>
         </g>
         <g transform="translate(350 74)"><line x1="-35" y1="0" x2="-35" y2="54" stroke="#30363d"/>
-          <text y="27" class="metric">0 dias</text>
+          <text y="27" class="metric">1 dias</text>
           <text y="48" class="label">Sequência atual</text>
         </g>
         <g transform="translate(645 74)"><line x1="-35" y1="0" x2="-35" y2="54" stroke="#30363d"/>
@@ -30,31 +30,31 @@
         </g>
     <text x="28" y="151" class="section">Linguagens mais usadas</text>
     <rect x="28" y="169" width="844" height="7" fill="#21262d"/>
-    <rect x="28.0" y="169" width="336.6" height="7" fill="#3178c6"/><rect x="365.6" y="169" width="198.2" height="7" fill="#f89820"/><rect x="564.8" y="169" width="178.9" height="7" fill="#f7df1e"/><rect x="744.7" y="169" width="71.0" height="7" fill="#3776ab"/><rect x="816.7" y="169" width="55.3" height="7" fill="#475569"/>
+    <rect x="28.0" y="169" width="338.5" height="7" fill="#3178c6"/><rect x="367.5" y="169" width="194.9" height="7" fill="#f89820"/><rect x="563.4" y="169" width="176.0" height="7" fill="#f7df1e"/><rect x="740.4" y="169" width="73.3" height="7" fill="#3776ab"/><rect x="814.8" y="169" width="57.2" height="7" fill="#475569"/>
     
         <g transform="translate(28.0 202)">
           <circle cx="4" cy="-3" r="3.5" fill="#3178c6"/>
           <text x="14" class="language">TypeScript</text>
-          <text x="14" y="15" class="percentage">39,9%</text>
+          <text x="14" y="15" class="percentage">40,1%</text>
         </g>
         <g transform="translate(196.8 202)">
           <circle cx="4" cy="-3" r="3.5" fill="#f89820"/>
           <text x="14" class="language">Java</text>
-          <text x="14" y="15" class="percentage">23,5%</text>
+          <text x="14" y="15" class="percentage">23,1%</text>
         </g>
         <g transform="translate(365.6 202)">
           <circle cx="4" cy="-3" r="3.5" fill="#f7df1e"/>
           <text x="14" class="language">JavaScript</text>
-          <text x="14" y="15" class="percentage">21,2%</text>
+          <text x="14" y="15" class="percentage">20,9%</text>
         </g>
         <g transform="translate(534.4 202)">
           <circle cx="4" cy="-3" r="3.5" fill="#3776ab"/>
           <text x="14" class="language">Python</text>
-          <text x="14" y="15" class="percentage">8,4%</text>
+          <text x="14" y="15" class="percentage">8,7%</text>
         </g>
         <g transform="translate(703.2 202)">
           <circle cx="4" cy="-3" r="3.5" fill="#475569"/>
           <text x="14" class="language">Outras</text>
-          <text x="14" y="15" class="percentage">7,0%</text>
+          <text x="14" y="15" class="percentage">7,3%</text>
         </g>
   </svg>
